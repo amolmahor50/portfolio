@@ -19,9 +19,9 @@ const Headline = ({
             <div className="pointer-events-none absolute -z-10 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-120 h-120 rounded-full bg-primary/20 blur-[130px]" />
             <div className="pointer-events-none absolute -z-10 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-70 h-70 rounded-full bg-secondary/10 blur-[80px]" />
 
-            <div className={`relative space-y-4 ${textAlign}`}>
+            <div className={`relative space-y-3 sm:space-y-4 ${textAlign}`}>
                 {/* Title */}
-                <Tag className="scroll-m-20 sm:text-3xl text-2xl md:text-4xl font-semibold tracking-tight  leading-tight">
+                <Tag className="scroll-m-20 text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-gray-900 leading-[1.15]">
                     {title}
                     {breakLine && <br />}
                     {highlight && (
@@ -37,7 +37,7 @@ const Headline = ({
                 {/* Subtitle */}
                 {subtitle && (
                     <p
-                        className={`leading-relaxed text-muted-foreground text-base lg:text-lg max-w-2xl mt-2 ${mx}`}
+                        className={`leading-relaxed text-gray-600 text-sm sm:text-base md:text-lg max-w-2xl ${mx}`}
                     >
                         {subtitle}
                     </p>

@@ -1,0 +1,22 @@
+# Amol Mahor — Full Stack Developer
+
+> Full Stack Developer based in Maharashtra, India (open to remote and full-time roles), specializing in React.js, Next.js, Node.js, Express.js, PostgreSQL, MongoDB, and Socket.io.
+
+## Core Profile
+- Name: Amol Mahor
+- Role: Full Stack Developer (2+ years production experience)
+- Current Company: Strelema (Web Developer, Nov 2025 – Present)
+- Education: Bachelor of Computer Science, Dr. Babasaheb Ambedkar Marathwada University (Sept 2022)
+- Location: Maharashtra, India (Open to Remote)
+- Email: amolmahor50@gmail.com
+- GitHub: https://github.com/amolmahor50
+- LinkedIn: https://linkedin.com/in/amol-mahor-a57a87202
+
+## Flagship Production Projects
+- SuperLeader Admin Panel (https://superleader.strelema.com): Enterprise admin dashboard for client record reports, assembly analysis, task management, and real-time client chat using React.js, Node.js, PostgreSQL, Socket.io, and Tailwind CSS.
+- HRMS Management Systems: Role-based Human Resource Management System for employee records, attendance, payroll, and organizational workflows with JWT authentication and PostgreSQL.
+- PollPandit Survey Platform (https://pollpandit.com) & Admin Dashboard (https://admin.pollpandit.com): Public polling platform and analytics dashboard built with React.js, Node.js, Express.js, and PostgreSQL.
+- Finances Bazaar (https://financesbazar.com): Financial marketplace for loan comparison, credit scoring, and EMI calculation built with React.js, Node.js, Express.js, MongoDB, and Redux.
+
+## Technical Skills
+React.js, Next.js, JavaScript (ES6+), Node.js, Express.js, PostgreSQL, MongoDB, Tailwind CSS, Redux Toolkit & Context API, Socket.io (WebSockets), JWT & Secure Auth, Role-Based Access Control (RBAC), HTML5 & Modern CSS, Shadcn UI & Material UI, Framer Motion, Firebase & Cloud Services, React Native, Admin Dashboard Architecture, Performance & SEO Optimization, Git & GitHub, Postman, DevOps.
